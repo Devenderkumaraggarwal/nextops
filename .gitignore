@@ -1,0 +1,17 @@
+# Terraform provider files
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Sensitive variable files
+*.tfvars
+*.tfvars.json
+
+# Terraform plan files
+*.tfplan
+
+# Environment variables
+.env
+.env.*
